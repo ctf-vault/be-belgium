@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: 1337up-ctf
+name: 1337UP
+country: BE
+organizer:
+  name: Intigriti
+  website: null
+website: https://ctf.intigriti.io/
+description: 1337UP is a capture-the-flag competition organised by Intigriti. The archive contains 3 edition(s), from 2022 to 2024.
+metadata:
+  established_year: 2022
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/749/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1597
+  url: https://ctftime.org/event/1597/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2134
+  url: https://ctftime.org/event/2134/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2446
+  url: https://ctftime.org/event/2446/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/1337UP
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
